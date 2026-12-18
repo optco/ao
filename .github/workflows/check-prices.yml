@@ -2,7 +2,7 @@ name: Check car prices
 
 on:
   schedule:
-    - cron: '30 7 * * 1'   # Mondays 09:30 SAST
+  #  - cron: '30 7 * * 1'   # Mondays 09:30 SAST
   workflow_dispatch:
 
 jobs:
